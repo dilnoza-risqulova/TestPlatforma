@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="TestPlatforma.Data/TestPlatforma.Data.csproj" />
+  <Project Path="TestPlatforma.Domain/TestPlatforma.Domain.csproj" />
+  <Project Path="TestPlatforma.Service/TestPlatforma.Service.csproj" />
+  <Project Path="TestPlatforma.WebApi/TestPlatforma.WebApi.csproj" />
+</Solution>

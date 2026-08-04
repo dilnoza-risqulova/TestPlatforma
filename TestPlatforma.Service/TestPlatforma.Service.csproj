@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\TestPlatforma.Data\TestPlatforma.Data.csproj" />
+    <ProjectReference Include="..\TestPlatforma.Domain\TestPlatforma.Domain.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,107 @@
+@baseUrl = https://localhost:7107
+
+### 1. Subject yaratish
+POST {{baseUrl}}/api/subjects
+Content-Type: application/json
+
+{
+  "name": "Matematika",
+  "description": "Algebra va geometriya"
+}
+
+
+### 2. Test yaratish
+POST {{baseUrl}}/api/tests
+Content-Type: application/json
+
+{
+  "subjectId": "b4d57e98-c285-4d22-a996-32d0985f04f0",
+  "title": "1-nazorat ishi",
+  "description": "Algebra bo'yicha test",
+  "passingPercentage": 60
+}
+
+
+### 3. Birinchi savol
+POST {{baseUrl}}/api/tests/308925e7-e028-42c1-bfca-9d319ea6989a/questions
+Content-Type: application/json
+
+{
+  "text": "2 + 2 nechiga teng?",
+  "points": 1,
+  "options": [
+    { "text": "3", "isCorrect": false },
+    { "text": "4", "isCorrect": true },
+    { "text": "5", "isCorrect": false },
+    { "text": "22", "isCorrect": false }
+  ]
+}
+
+### 4. Ikkinchi savol
+POST {{baseUrl}}/api/tests/308925e7-e028-42c1-bfca-9d319ea6989a/questions
+Content-Type: application/json
+
+{
+  "text": "5 x 3 nechiga teng?",
+  "points": 1,
+  "options": [
+    { "text": "15", "isCorrect": true },
+    { "text": "8", "isCorrect": false },
+    { "text": "10", "isCorrect": false },
+    { "text": "53", "isCorrect": false }
+  ]
+}
+
+### 5. Uchinchi savol
+POST {{baseUrl}}/api/tests/308925e7-e028-42c1-bfca-9d319ea6989a/questions
+Content-Type: application/json
+
+{
+  "text": "10 ning kvadrat ildizi nechiga teng?",
+  "points": 1,
+  "options": [
+    { "text": "100", "isCorrect": false },
+    { "text": "3.16", "isCorrect": true },
+    { "text": "5", "isCorrect": false },
+    { "text": "20", "isCorrect": false }
+  ]
+}
+
+    ### 6. Testni publish qilish
+PATCH {{baseUrl}}/api/tests/308925e7-e028-42c1-bfca-9d319ea6989a/publish
+### 7. O'quvchi uchun testni ko'rish
+GET {{baseUrl}}/api/student-tests/308925e7-e028-42c1-bfca-9d319ea6989a
+
+### 8. Testga javob topshirish
+POST {{baseUrl}}/api/student-tests/308925e7-e028-42c1-bfca-9d319ea6989a/submit
+Content-Type: application/json
+
+{
+  "studentName": "Ali Aliyev",
+  "answers": [
+    { "questionId": "1c3bfdf0-6ad2-479a-9366-2a3691d84246", "selectedOptionId": "ac5b62f5-caf7-4321-9560-0045838a593c" },
+    { "questionId": "580e298a-f105-4cb4-86f2-b3f9885739cb", "selectedOptionId": "c0ebdfe0-2a19-4ccd-999c-bd106e18f9f2" },
+    { "questionId": "99e41764-44e2-4727-ba00-755b28fd56dd", "selectedOptionId": "571221ef-85c4-4d6a-bf98-78dcba6255d5" },
+    { "questionId": "d31c22da-75f2-4a3c-b9ec-7a921a359b8b", "selectedOptionId": "4900aaa7-7c0e-442a-855c-886cd7f361ed" }
+  ]
+}
+
+  ### 9. Test natijalarini ko'rish
+GET {{baseUrl}}/api/tests/308925e7-e028-42c1-bfca-9d319ea6989a/results
+
+### 10. Mavjud bo'lmagan Id (404 kutilmoqda)
+GET {{baseUrl}}/api/subjects/00000000-0000-0000-0000-000000000000
+
+### 11. Boshqa savolga tegishli optionId (400 kutilmoqda)
+POST {{baseUrl}}/api/student-tests/308925e7-e028-42c1-bfca-9d319ea6989a/submit
+Content-Type: application/json
+
+{
+  "studentName": "Test Xato",
+  "answers": [
+    { "questionId": "1c3bfdf0-6ad2-479a-9366-2a3691d84246", "selectedOptionId": "73ee2e2d-53fe-49f7-a0be-69eb41ae0f18" },
+    { "questionId": "580e298a-f105-4cb4-86f2-b3f9885739cb", "selectedOptionId": "c0ebdfe0-2a19-4ccd-999c-bd106e18f9f2" },
+    { "questionId": "99e41764-44e2-4727-ba00-755b28fd56dd", "selectedOptionId": "571221ef-85c4-4d6a-bf98-78dcba6255d5" },
+    { "questionId": "d31c22da-75f2-4a3c-b9ec-7a921a359b8b", "selectedOptionId": "4900aaa7-7c0e-442a-855c-886cd7f361ed" }
+  ]
+}

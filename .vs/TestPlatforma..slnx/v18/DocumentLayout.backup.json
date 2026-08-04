@@ -1,0 +1,679 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A0EF906E-B8C1-9944-D165-1800869EA5B8}|TestPlatforma.WebApi\\TestPlatforma.WebApi.csproj|c:\\users\\alicom\\source\\repos\\vazifa\\testplatforma\\testplatforma.webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A0EF906E-B8C1-9944-D165-1800869EA5B8}|TestPlatforma.WebApi\\TestPlatforma.WebApi.csproj|solutionrelative:testplatforma.webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{055C7C78-BE15-47B9-BB4E-C8D04868A192}|Solution Items{055C7C78-BE15-47B9-BB4E-C8D04868A192}|C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{055C7C78-BE15-47B9-BB4E-C8D04868A192}|Solution Items{055C7C78-BE15-47B9-BB4E-C8D04868A192}|solutionrelative:README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B05190C0-924B-1DFA-028F-9A5EA2316D75}|TestPlatforma.Service\\TestPlatforma.Service.csproj|c:\\users\\alicom\\source\\repos\\vazifa\\testplatforma\\testplatforma.service\\services\\attemptservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B05190C0-924B-1DFA-028F-9A5EA2316D75}|TestPlatforma.Service\\TestPlatforma.Service.csproj|solutionrelative:testplatforma.service\\services\\attemptservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0EF906E-B8C1-9944-D165-1800869EA5B8}|TestPlatforma.WebApi\\TestPlatforma.WebApi.csproj|c:\\users\\alicom\\source\\repos\\vazifa\\testplatforma\\testplatforma.webapi\\testplatforma.webapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{A0EF906E-B8C1-9944-D165-1800869EA5B8}|TestPlatforma.WebApi\\TestPlatforma.WebApi.csproj|solutionrelative:testplatforma.webapi\\testplatforma.webapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B05190C0-924B-1DFA-028F-9A5EA2316D75}|TestPlatforma.Service\\TestPlatforma.Service.csproj|c:\\users\\alicom\\source\\repos\\vazifa\\testplatforma\\testplatforma.service\\services\\subjectservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B05190C0-924B-1DFA-028F-9A5EA2316D75}|TestPlatforma.Service\\TestPlatforma.Service.csproj|solutionrelative:testplatforma.service\\services\\subjectservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0EF906E-B8C1-9944-D165-1800869EA5B8}|TestPlatforma.WebApi\\TestPlatforma.WebApi.csproj|c:\\users\\alicom\\source\\repos\\vazifa\\testplatforma\\testplatforma.webapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A0EF906E-B8C1-9944-D165-1800869EA5B8}|TestPlatforma.WebApi\\TestPlatforma.WebApi.csproj|solutionrelative:testplatforma.webapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0EF906E-B8C1-9944-D165-1800869EA5B8}|TestPlatforma.WebApi\\TestPlatforma.WebApi.csproj|c:\\users\\alicom\\source\\repos\\vazifa\\testplatforma\\testplatforma.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0EF906E-B8C1-9944-D165-1800869EA5B8}|TestPlatforma.WebApi\\TestPlatforma.WebApi.csproj|solutionrelative:testplatforma.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0EF906E-B8C1-9944-D165-1800869EA5B8}|TestPlatforma.WebApi\\TestPlatforma.WebApi.csproj|c:\\users\\alicom\\source\\repos\\vazifa\\testplatforma\\testplatforma.webapi\\middlewares\\exceptionhandlingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0EF906E-B8C1-9944-D165-1800869EA5B8}|TestPlatforma.WebApi\\TestPlatforma.WebApi.csproj|solutionrelative:testplatforma.webapi\\middlewares\\exceptionhandlingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0EF906E-B8C1-9944-D165-1800869EA5B8}|TestPlatforma.WebApi\\TestPlatforma.WebApi.csproj|c:\\users\\alicom\\source\\repos\\vazifa\\testplatforma\\testplatforma.webapi\\controllers\\testscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0EF906E-B8C1-9944-D165-1800869EA5B8}|TestPlatforma.WebApi\\TestPlatforma.WebApi.csproj|solutionrelative:testplatforma.webapi\\controllers\\testscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0EF906E-B8C1-9944-D165-1800869EA5B8}|TestPlatforma.WebApi\\TestPlatforma.WebApi.csproj|c:\\users\\alicom\\source\\repos\\vazifa\\testplatforma\\testplatforma.webapi\\controllers\\subjectscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0EF906E-B8C1-9944-D165-1800869EA5B8}|TestPlatforma.WebApi\\TestPlatforma.WebApi.csproj|solutionrelative:testplatforma.webapi\\controllers\\subjectscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0EF906E-B8C1-9944-D165-1800869EA5B8}|TestPlatforma.WebApi\\TestPlatforma.WebApi.csproj|c:\\users\\alicom\\source\\repos\\vazifa\\testplatforma\\testplatforma.webapi\\controllers\\studenttestscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0EF906E-B8C1-9944-D165-1800869EA5B8}|TestPlatforma.WebApi\\TestPlatforma.WebApi.csproj|solutionrelative:testplatforma.webapi\\controllers\\studenttestscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0EF906E-B8C1-9944-D165-1800869EA5B8}|TestPlatforma.WebApi\\TestPlatforma.WebApi.csproj|c:\\users\\alicom\\source\\repos\\vazifa\\testplatforma\\testplatforma.webapi\\controllers\\questionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0EF906E-B8C1-9944-D165-1800869EA5B8}|TestPlatforma.WebApi\\TestPlatforma.WebApi.csproj|solutionrelative:testplatforma.webapi\\controllers\\questionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0EF906E-B8C1-9944-D165-1800869EA5B8}|TestPlatforma.WebApi\\TestPlatforma.WebApi.csproj|c:\\users\\alicom\\source\\repos\\vazifa\\testplatforma\\testplatforma.webapi\\controllers\\attemptscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0EF906E-B8C1-9944-D165-1800869EA5B8}|TestPlatforma.WebApi\\TestPlatforma.WebApi.csproj|solutionrelative:testplatforma.webapi\\controllers\\attemptscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B05190C0-924B-1DFA-028F-9A5EA2316D75}|TestPlatforma.Service\\TestPlatforma.Service.csproj|c:\\users\\alicom\\source\\repos\\vazifa\\testplatforma\\testplatforma.service\\services\\testservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B05190C0-924B-1DFA-028F-9A5EA2316D75}|TestPlatforma.Service\\TestPlatforma.Service.csproj|solutionrelative:testplatforma.service\\services\\testservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B05190C0-924B-1DFA-028F-9A5EA2316D75}|TestPlatforma.Service\\TestPlatforma.Service.csproj|c:\\users\\alicom\\source\\repos\\vazifa\\testplatforma\\testplatforma.service\\services\\questionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B05190C0-924B-1DFA-028F-9A5EA2316D75}|TestPlatforma.Service\\TestPlatforma.Service.csproj|solutionrelative:testplatforma.service\\services\\questionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B05190C0-924B-1DFA-028F-9A5EA2316D75}|TestPlatforma.Service\\TestPlatforma.Service.csproj|c:\\users\\alicom\\source\\repos\\vazifa\\testplatforma\\testplatforma.service\\interfaces\\isubjectservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B05190C0-924B-1DFA-028F-9A5EA2316D75}|TestPlatforma.Service\\TestPlatforma.Service.csproj|solutionrelative:testplatforma.service\\interfaces\\isubjectservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B05190C0-924B-1DFA-028F-9A5EA2316D75}|TestPlatforma.Service\\TestPlatforma.Service.csproj|c:\\users\\alicom\\source\\repos\\vazifa\\testplatforma\\testplatforma.service\\interfaces\\iattemptservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B05190C0-924B-1DFA-028F-9A5EA2316D75}|TestPlatforma.Service\\TestPlatforma.Service.csproj|solutionrelative:testplatforma.service\\interfaces\\iattemptservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B05190C0-924B-1DFA-028F-9A5EA2316D75}|TestPlatforma.Service\\TestPlatforma.Service.csproj|c:\\users\\alicom\\source\\repos\\vazifa\\testplatforma\\testplatforma.service\\interfaces\\itestservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B05190C0-924B-1DFA-028F-9A5EA2316D75}|TestPlatforma.Service\\TestPlatforma.Service.csproj|solutionrelative:testplatforma.service\\interfaces\\itestservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B05190C0-924B-1DFA-028F-9A5EA2316D75}|TestPlatforma.Service\\TestPlatforma.Service.csproj|c:\\users\\alicom\\source\\repos\\vazifa\\testplatforma\\testplatforma.service\\interfaces\\iquestionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B05190C0-924B-1DFA-028F-9A5EA2316D75}|TestPlatforma.Service\\TestPlatforma.Service.csproj|solutionrelative:testplatforma.service\\interfaces\\iquestionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B05190C0-924B-1DFA-028F-9A5EA2316D75}|TestPlatforma.Service\\TestPlatforma.Service.csproj|c:\\users\\alicom\\source\\repos\\vazifa\\testplatforma\\testplatforma.service\\helpers\\scorecalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B05190C0-924B-1DFA-028F-9A5EA2316D75}|TestPlatforma.Service\\TestPlatforma.Service.csproj|solutionrelative:testplatforma.service\\helpers\\scorecalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B05190C0-924B-1DFA-028F-9A5EA2316D75}|TestPlatforma.Service\\TestPlatforma.Service.csproj|c:\\users\\alicom\\source\\repos\\vazifa\\testplatforma\\testplatforma.service\\exceptions\\validationexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B05190C0-924B-1DFA-028F-9A5EA2316D75}|TestPlatforma.Service\\TestPlatforma.Service.csproj|solutionrelative:testplatforma.service\\exceptions\\validationexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B05190C0-924B-1DFA-028F-9A5EA2316D75}|TestPlatforma.Service\\TestPlatforma.Service.csproj|c:\\users\\alicom\\source\\repos\\vazifa\\testplatforma\\testplatforma.service\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B05190C0-924B-1DFA-028F-9A5EA2316D75}|TestPlatforma.Service\\TestPlatforma.Service.csproj|solutionrelative:testplatforma.service\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B05190C0-924B-1DFA-028F-9A5EA2316D75}|TestPlatforma.Service\\TestPlatforma.Service.csproj|c:\\users\\alicom\\source\\repos\\vazifa\\testplatforma\\testplatforma.service\\exceptions\\conflictexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B05190C0-924B-1DFA-028F-9A5EA2316D75}|TestPlatforma.Service\\TestPlatforma.Service.csproj|solutionrelative:testplatforma.service\\exceptions\\conflictexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B05190C0-924B-1DFA-028F-9A5EA2316D75}|TestPlatforma.Service\\TestPlatforma.Service.csproj|c:\\users\\alicom\\source\\repos\\vazifa\\testplatforma\\testplatforma.service\\dtos\\subjects\\subjectdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B05190C0-924B-1DFA-028F-9A5EA2316D75}|TestPlatforma.Service\\TestPlatforma.Service.csproj|solutionrelative:testplatforma.service\\dtos\\subjects\\subjectdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B05190C0-924B-1DFA-028F-9A5EA2316D75}|TestPlatforma.Service\\TestPlatforma.Service.csproj|c:\\users\\alicom\\source\\repos\\vazifa\\testplatforma\\testplatforma.service\\dtos\\tests\\testdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B05190C0-924B-1DFA-028F-9A5EA2316D75}|TestPlatforma.Service\\TestPlatforma.Service.csproj|solutionrelative:testplatforma.service\\dtos\\tests\\testdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B05190C0-924B-1DFA-028F-9A5EA2316D75}|TestPlatforma.Service\\TestPlatforma.Service.csproj|c:\\users\\alicom\\source\\repos\\vazifa\\testplatforma\\testplatforma.service\\dtos\\questions\\questiondtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B05190C0-924B-1DFA-028F-9A5EA2316D75}|TestPlatforma.Service\\TestPlatforma.Service.csproj|solutionrelative:testplatforma.service\\dtos\\questions\\questiondtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B05190C0-924B-1DFA-028F-9A5EA2316D75}|TestPlatforma.Service\\TestPlatforma.Service.csproj|c:\\users\\alicom\\source\\repos\\vazifa\\testplatforma\\testplatforma.service\\dtos\\attempts\\attemptdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B05190C0-924B-1DFA-028F-9A5EA2316D75}|TestPlatforma.Service\\TestPlatforma.Service.csproj|solutionrelative:testplatforma.service\\dtos\\attempts\\attemptdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C9C05C8-730E-0F3B-5E85-5454DEB35666}|TestPlatforma.Domain\\TestPlatforma.Domain.csproj|c:\\users\\alicom\\source\\repos\\vazifa\\testplatforma\\testplatforma.domain\\entities\\testattempt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C9C05C8-730E-0F3B-5E85-5454DEB35666}|TestPlatforma.Domain\\TestPlatforma.Domain.csproj|solutionrelative:testplatforma.domain\\entities\\testattempt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C9C05C8-730E-0F3B-5E85-5454DEB35666}|TestPlatforma.Domain\\TestPlatforma.Domain.csproj|c:\\users\\alicom\\source\\repos\\vazifa\\testplatforma\\testplatforma.domain\\entities\\test.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C9C05C8-730E-0F3B-5E85-5454DEB35666}|TestPlatforma.Domain\\TestPlatforma.Domain.csproj|solutionrelative:testplatforma.domain\\entities\\test.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C9C05C8-730E-0F3B-5E85-5454DEB35666}|TestPlatforma.Domain\\TestPlatforma.Domain.csproj|c:\\users\\alicom\\source\\repos\\vazifa\\testplatforma\\testplatforma.domain\\entities\\subject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C9C05C8-730E-0F3B-5E85-5454DEB35666}|TestPlatforma.Domain\\TestPlatforma.Domain.csproj|solutionrelative:testplatforma.domain\\entities\\subject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C9C05C8-730E-0F3B-5E85-5454DEB35666}|TestPlatforma.Domain\\TestPlatforma.Domain.csproj|c:\\users\\alicom\\source\\repos\\vazifa\\testplatforma\\testplatforma.domain\\entities\\studentanswer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C9C05C8-730E-0F3B-5E85-5454DEB35666}|TestPlatforma.Domain\\TestPlatforma.Domain.csproj|solutionrelative:testplatforma.domain\\entities\\studentanswer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C9C05C8-730E-0F3B-5E85-5454DEB35666}|TestPlatforma.Domain\\TestPlatforma.Domain.csproj|c:\\users\\alicom\\source\\repos\\vazifa\\testplatforma\\testplatforma.domain\\entities\\question.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C9C05C8-730E-0F3B-5E85-5454DEB35666}|TestPlatforma.Domain\\TestPlatforma.Domain.csproj|solutionrelative:testplatforma.domain\\entities\\question.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C9C05C8-730E-0F3B-5E85-5454DEB35666}|TestPlatforma.Domain\\TestPlatforma.Domain.csproj|c:\\users\\alicom\\source\\repos\\vazifa\\testplatforma\\testplatforma.domain\\entities\\answeroption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C9C05C8-730E-0F3B-5E85-5454DEB35666}|TestPlatforma.Domain\\TestPlatforma.Domain.csproj|solutionrelative:testplatforma.domain\\entities\\answeroption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C9C05C8-730E-0F3B-5E85-5454DEB35666}|TestPlatforma.Domain\\TestPlatforma.Domain.csproj|c:\\users\\alicom\\source\\repos\\vazifa\\testplatforma\\testplatforma.domain\\configuration\\auditable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C9C05C8-730E-0F3B-5E85-5454DEB35666}|TestPlatforma.Domain\\TestPlatforma.Domain.csproj|solutionrelative:testplatforma.domain\\configuration\\auditable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0906F8AD-3E3A-92CB-D86C-DB79DA103909}|TestPlatforma.Data\\TestPlatforma.Data.csproj|c:\\users\\alicom\\source\\repos\\vazifa\\testplatforma\\testplatforma.data\\repositories\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0906F8AD-3E3A-92CB-D86C-DB79DA103909}|TestPlatforma.Data\\TestPlatforma.Data.csproj|solutionrelative:testplatforma.data\\repositories\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0906F8AD-3E3A-92CB-D86C-DB79DA103909}|TestPlatforma.Data\\TestPlatforma.Data.csproj|c:\\users\\alicom\\source\\repos\\vazifa\\testplatforma\\testplatforma.data\\irepositories\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0906F8AD-3E3A-92CB-D86C-DB79DA103909}|TestPlatforma.Data\\TestPlatforma.Data.csproj|solutionrelative:testplatforma.data\\irepositories\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0906F8AD-3E3A-92CB-D86C-DB79DA103909}|TestPlatforma.Data\\TestPlatforma.Data.csproj|c:\\users\\alicom\\source\\repos\\vazifa\\testplatforma\\testplatforma.data\\context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0906F8AD-3E3A-92CB-D86C-DB79DA103909}|TestPlatforma.Data\\TestPlatforma.Data.csproj|solutionrelative:testplatforma.data\\context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0EF906E-B8C1-9944-D165-1800869EA5B8}|TestPlatforma.WebApi\\TestPlatforma.WebApi.csproj|c:\\users\\alicom\\source\\repos\\vazifa\\testplatforma\\testplatforma.webapi\\testplatforma.webapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A0EF906E-B8C1-9944-D165-1800869EA5B8}|TestPlatforma.WebApi\\TestPlatforma.WebApi.csproj|solutionrelative:testplatforma.webapi\\testplatforma.webapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0EF906E-B8C1-9944-D165-1800869EA5B8}|TestPlatforma.WebApi\\TestPlatforma.WebApi.csproj|c:\\users\\alicom\\source\\repos\\vazifa\\testplatforma\\testplatforma.webapi\\models\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0EF906E-B8C1-9944-D165-1800869EA5B8}|TestPlatforma.WebApi\\TestPlatforma.WebApi.csproj|solutionrelative:testplatforma.webapi\\models\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0906F8AD-3E3A-92CB-D86C-DB79DA103909}|TestPlatforma.Data\\TestPlatforma.Data.csproj|c:\\users\\alicom\\source\\repos\\vazifa\\testplatforma\\testplatforma.data\\migrations\\20260804041728_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0906F8AD-3E3A-92CB-D86C-DB79DA103909}|TestPlatforma.Data\\TestPlatforma.Data.csproj|solutionrelative:testplatforma.data\\migrations\\20260804041728_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 20,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\README.md",
+              "RelativeDocumentMoniker": "README.md",
+              "ToolTip": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\README.md",
+              "RelativeToolTip": "README.md",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAwwB8AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-08-04T10:43:40.403Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TestPlatforma.WebApi.http",
+              "DocumentMoniker": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.WebApi\\TestPlatforma.WebApi.http",
+              "RelativeDocumentMoniker": "TestPlatforma.WebApi\\TestPlatforma.WebApi.http",
+              "ToolTip": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.WebApi\\TestPlatforma.WebApi.http",
+              "RelativeToolTip": "TestPlatforma.WebApi\\TestPlatforma.WebApi.http",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAQwGoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-08-04T10:07:25.288Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AttemptService.cs",
+              "DocumentMoniker": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.Service\\Services\\AttemptService.cs",
+              "RelativeDocumentMoniker": "TestPlatforma.Service\\Services\\AttemptService.cs",
+              "ToolTip": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.Service\\Services\\AttemptService.cs",
+              "RelativeToolTip": "TestPlatforma.Service\\Services\\AttemptService.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAMwDoAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-01T13:55:38.053Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.WebApi\\appsettings.json",
+              "RelativeDocumentMoniker": "TestPlatforma.WebApi\\appsettings.json",
+              "ToolTip": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.WebApi\\appsettings.json",
+              "RelativeToolTip": "TestPlatforma.WebApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-08-04T03:21:35.221Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SubjectService.cs",
+              "DocumentMoniker": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.Service\\Services\\SubjectService.cs",
+              "RelativeDocumentMoniker": "TestPlatforma.Service\\Services\\SubjectService.cs",
+              "ToolTip": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.Service\\Services\\SubjectService.cs",
+              "RelativeToolTip": "TestPlatforma.Service\\Services\\SubjectService.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAUwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-01T13:54:57.464Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SubjectsController.cs",
+              "DocumentMoniker": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.WebApi\\Controllers\\SubjectsController.cs",
+              "RelativeDocumentMoniker": "TestPlatforma.WebApi\\Controllers\\SubjectsController.cs",
+              "ToolTip": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.WebApi\\Controllers\\SubjectsController.cs",
+              "RelativeToolTip": "TestPlatforma.WebApi\\Controllers\\SubjectsController.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAkwEoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-01T13:58:12.505Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.WebApi\\Program.cs",
+              "RelativeDocumentMoniker": "TestPlatforma.WebApi\\Program.cs",
+              "ToolTip": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.WebApi\\Program.cs",
+              "RelativeToolTip": "TestPlatforma.WebApi\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-04T03:22:31.516Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "StudentTestsController.cs",
+              "DocumentMoniker": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.WebApi\\Controllers\\StudentTestsController.cs",
+              "RelativeDocumentMoniker": "TestPlatforma.WebApi\\Controllers\\StudentTestsController.cs",
+              "ToolTip": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.WebApi\\Controllers\\StudentTestsController.cs",
+              "RelativeToolTip": "TestPlatforma.WebApi\\Controllers\\StudentTestsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-01T13:59:25.52Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.WebApi\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "TestPlatforma.WebApi\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.WebApi\\Properties\\launchSettings.json",
+              "RelativeToolTip": "TestPlatforma.WebApi\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-08-04T10:04:14.884Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "QuestionsController.cs",
+              "DocumentMoniker": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.WebApi\\Controllers\\QuestionsController.cs",
+              "RelativeDocumentMoniker": "TestPlatforma.WebApi\\Controllers\\QuestionsController.cs",
+              "ToolTip": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.WebApi\\Controllers\\QuestionsController.cs",
+              "RelativeToolTip": "TestPlatforma.WebApi\\Controllers\\QuestionsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-01T13:57:44.548Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TestsController.cs",
+              "DocumentMoniker": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.WebApi\\Controllers\\TestsController.cs",
+              "RelativeDocumentMoniker": "TestPlatforma.WebApi\\Controllers\\TestsController.cs",
+              "ToolTip": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.WebApi\\Controllers\\TestsController.cs",
+              "RelativeToolTip": "TestPlatforma.WebApi\\Controllers\\TestsController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAIwG4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-01T13:56:44.063Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ExceptionHandlingMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.WebApi\\Middlewares\\ExceptionHandlingMiddleware.cs",
+              "RelativeDocumentMoniker": "TestPlatforma.WebApi\\Middlewares\\ExceptionHandlingMiddleware.cs",
+              "ToolTip": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.WebApi\\Middlewares\\ExceptionHandlingMiddleware.cs",
+              "RelativeToolTip": "TestPlatforma.WebApi\\Middlewares\\ExceptionHandlingMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-01T14:00:56.363Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AttemptsController.cs",
+              "DocumentMoniker": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.WebApi\\Controllers\\AttemptsController.cs",
+              "RelativeDocumentMoniker": "TestPlatforma.WebApi\\Controllers\\AttemptsController.cs",
+              "ToolTip": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.WebApi\\Controllers\\AttemptsController.cs",
+              "RelativeToolTip": "TestPlatforma.WebApi\\Controllers\\AttemptsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-04T07:52:16.024Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "TestService.cs",
+              "DocumentMoniker": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.Service\\Services\\TestService.cs",
+              "RelativeDocumentMoniker": "TestPlatforma.Service\\Services\\TestService.cs",
+              "ToolTip": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.Service\\Services\\TestService.cs",
+              "RelativeToolTip": "TestPlatforma.Service\\Services\\TestService.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAwwJEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-01T13:55:09.474Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "QuestionService.cs",
+              "DocumentMoniker": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.Service\\Services\\QuestionService.cs",
+              "RelativeDocumentMoniker": "TestPlatforma.Service\\Services\\QuestionService.cs",
+              "ToolTip": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.Service\\Services\\QuestionService.cs",
+              "RelativeToolTip": "TestPlatforma.Service\\Services\\QuestionService.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAgwFIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-01T13:55:23.875Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ISubjectService.cs",
+              "DocumentMoniker": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.Service\\Interfaces\\ISubjectService.cs",
+              "RelativeDocumentMoniker": "TestPlatforma.Service\\Interfaces\\ISubjectService.cs",
+              "ToolTip": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.Service\\Interfaces\\ISubjectService.cs",
+              "RelativeToolTip": "TestPlatforma.Service\\Interfaces\\ISubjectService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-01T13:53:44.098Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IAttemptService.cs",
+              "DocumentMoniker": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.Service\\Interfaces\\IAttemptService.cs",
+              "RelativeDocumentMoniker": "TestPlatforma.Service\\Interfaces\\IAttemptService.cs",
+              "ToolTip": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.Service\\Interfaces\\IAttemptService.cs",
+              "RelativeToolTip": "TestPlatforma.Service\\Interfaces\\IAttemptService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-01T13:54:26.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ITestService.cs",
+              "DocumentMoniker": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.Service\\Interfaces\\ITestService.cs",
+              "RelativeDocumentMoniker": "TestPlatforma.Service\\Interfaces\\ITestService.cs",
+              "ToolTip": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.Service\\Interfaces\\ITestService.cs",
+              "RelativeToolTip": "TestPlatforma.Service\\Interfaces\\ITestService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAACZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-01T13:53:58.368Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IQuestionService.cs",
+              "DocumentMoniker": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.Service\\Interfaces\\IQuestionService.cs",
+              "RelativeDocumentMoniker": "TestPlatforma.Service\\Interfaces\\IQuestionService.cs",
+              "ToolTip": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.Service\\Interfaces\\IQuestionService.cs",
+              "RelativeToolTip": "TestPlatforma.Service\\Interfaces\\IQuestionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-01T13:54:12.242Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ScoreCalculator.cs",
+              "DocumentMoniker": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.Service\\Helpers\\ScoreCalculator.cs",
+              "RelativeDocumentMoniker": "TestPlatforma.Service\\Helpers\\ScoreCalculator.cs",
+              "ToolTip": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.Service\\Helpers\\ScoreCalculator.cs",
+              "RelativeToolTip": "TestPlatforma.Service\\Helpers\\ScoreCalculator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-01T13:52:45.808Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ValidationException.cs",
+              "DocumentMoniker": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.Service\\Exceptions\\ValidationException.cs",
+              "RelativeDocumentMoniker": "TestPlatforma.Service\\Exceptions\\ValidationException.cs",
+              "ToolTip": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.Service\\Exceptions\\ValidationException.cs",
+              "RelativeToolTip": "TestPlatforma.Service\\Exceptions\\ValidationException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-01T13:51:42.717Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "NotFoundException.cs",
+              "DocumentMoniker": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.Service\\Exceptions\\NotFoundException.cs",
+              "RelativeDocumentMoniker": "TestPlatforma.Service\\Exceptions\\NotFoundException.cs",
+              "ToolTip": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.Service\\Exceptions\\NotFoundException.cs",
+              "RelativeToolTip": "TestPlatforma.Service\\Exceptions\\NotFoundException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-01T13:51:18.49Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ConflictException.cs",
+              "DocumentMoniker": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.Service\\Exceptions\\ConflictException.cs",
+              "RelativeDocumentMoniker": "TestPlatforma.Service\\Exceptions\\ConflictException.cs",
+              "ToolTip": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.Service\\Exceptions\\ConflictException.cs",
+              "RelativeToolTip": "TestPlatforma.Service\\Exceptions\\ConflictException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-01T13:52:08.672Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "SubjectDtos.cs",
+              "DocumentMoniker": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.Service\\DTOs\\Subjects\\SubjectDtos.cs",
+              "RelativeDocumentMoniker": "TestPlatforma.Service\\DTOs\\Subjects\\SubjectDtos.cs",
+              "ToolTip": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.Service\\DTOs\\Subjects\\SubjectDtos.cs",
+              "RelativeToolTip": "TestPlatforma.Service\\DTOs\\Subjects\\SubjectDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAACDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-04T04:47:34.998Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "TestDtos.cs",
+              "DocumentMoniker": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.Service\\DTOs\\Tests\\TestDtos.cs",
+              "RelativeDocumentMoniker": "TestPlatforma.Service\\DTOs\\Tests\\TestDtos.cs",
+              "ToolTip": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.Service\\DTOs\\Tests\\TestDtos.cs",
+              "RelativeToolTip": "TestPlatforma.Service\\DTOs\\Tests\\TestDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-04T04:47:53.143Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "QuestionDtos.cs",
+              "DocumentMoniker": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.Service\\DTOs\\Questions\\QuestionDtos.cs",
+              "RelativeDocumentMoniker": "TestPlatforma.Service\\DTOs\\Questions\\QuestionDtos.cs",
+              "ToolTip": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.Service\\DTOs\\Questions\\QuestionDtos.cs",
+              "RelativeToolTip": "TestPlatforma.Service\\DTOs\\Questions\\QuestionDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-04T04:48:22.652Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "AttemptDtos.cs",
+              "DocumentMoniker": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.Service\\DTOs\\Attempts\\AttemptDtos.cs",
+              "RelativeDocumentMoniker": "TestPlatforma.Service\\DTOs\\Attempts\\AttemptDtos.cs",
+              "ToolTip": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.Service\\DTOs\\Attempts\\AttemptDtos.cs",
+              "RelativeToolTip": "TestPlatforma.Service\\DTOs\\Attempts\\AttemptDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-04T04:48:44.66Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "TestAttempt.cs",
+              "DocumentMoniker": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.Domain\\Entities\\TestAttempt.cs",
+              "RelativeDocumentMoniker": "TestPlatforma.Domain\\Entities\\TestAttempt.cs",
+              "ToolTip": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.Domain\\Entities\\TestAttempt.cs",
+              "RelativeToolTip": "TestPlatforma.Domain\\Entities\\TestAttempt.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-01T13:39:23.751Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Test.cs",
+              "DocumentMoniker": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.Domain\\Entities\\Test.cs",
+              "RelativeDocumentMoniker": "TestPlatforma.Domain\\Entities\\Test.cs",
+              "ToolTip": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.Domain\\Entities\\Test.cs",
+              "RelativeToolTip": "TestPlatforma.Domain\\Entities\\Test.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-01T13:38:26.287Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Subject.cs",
+              "DocumentMoniker": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.Domain\\Entities\\Subject.cs",
+              "RelativeDocumentMoniker": "TestPlatforma.Domain\\Entities\\Subject.cs",
+              "ToolTip": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.Domain\\Entities\\Subject.cs",
+              "RelativeToolTip": "TestPlatforma.Domain\\Entities\\Subject.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-01T13:37:54.339Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "StudentAnswer.cs",
+              "DocumentMoniker": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.Domain\\Entities\\StudentAnswer.cs",
+              "RelativeDocumentMoniker": "TestPlatforma.Domain\\Entities\\StudentAnswer.cs",
+              "ToolTip": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.Domain\\Entities\\StudentAnswer.cs",
+              "RelativeToolTip": "TestPlatforma.Domain\\Entities\\StudentAnswer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-01T13:39:43.245Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Question.cs",
+              "DocumentMoniker": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.Domain\\Entities\\Question.cs",
+              "RelativeDocumentMoniker": "TestPlatforma.Domain\\Entities\\Question.cs",
+              "ToolTip": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.Domain\\Entities\\Question.cs",
+              "RelativeToolTip": "TestPlatforma.Domain\\Entities\\Question.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-01T13:38:36.595Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "AnswerOption.cs",
+              "DocumentMoniker": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.Domain\\Entities\\AnswerOption.cs",
+              "RelativeDocumentMoniker": "TestPlatforma.Domain\\Entities\\AnswerOption.cs",
+              "ToolTip": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.Domain\\Entities\\AnswerOption.cs",
+              "RelativeToolTip": "TestPlatforma.Domain\\Entities\\AnswerOption.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-01T13:39:03.683Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Auditable.cs",
+              "DocumentMoniker": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.Domain\\Configuration\\Auditable.cs",
+              "RelativeDocumentMoniker": "TestPlatforma.Domain\\Configuration\\Auditable.cs",
+              "ToolTip": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.Domain\\Configuration\\Auditable.cs",
+              "RelativeToolTip": "TestPlatforma.Domain\\Configuration\\Auditable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-01T13:35:21.477Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.Data\\Repositories\\Repository.cs",
+              "RelativeDocumentMoniker": "TestPlatforma.Data\\Repositories\\Repository.cs",
+              "ToolTip": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.Data\\Repositories\\Repository.cs",
+              "RelativeToolTip": "TestPlatforma.Data\\Repositories\\Repository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-01T13:42:35.673Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.Data\\IRepositories\\IRepository.cs",
+              "RelativeDocumentMoniker": "TestPlatforma.Data\\IRepositories\\IRepository.cs",
+              "ToolTip": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.Data\\IRepositories\\IRepository.cs",
+              "RelativeToolTip": "TestPlatforma.Data\\IRepositories\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-01T13:41:52.494Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.Data\\Context\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "TestPlatforma.Data\\Context\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.Data\\Context\\AppDbContext.cs",
+              "RelativeToolTip": "TestPlatforma.Data\\Context\\AppDbContext.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAADwvwwAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-01T13:41:01.388Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "TestPlatforma.WebApi.csproj",
+              "DocumentMoniker": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.WebApi\\TestPlatforma.WebApi.csproj",
+              "RelativeDocumentMoniker": "TestPlatforma.WebApi\\TestPlatforma.WebApi.csproj",
+              "ToolTip": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.WebApi\\TestPlatforma.WebApi.csproj",
+              "RelativeToolTip": "TestPlatforma.WebApi\\TestPlatforma.WebApi.csproj",
+              "ViewState": "AgIAAAAAAAAAhbfsnJQewBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-08-04T04:15:10.143Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "ApiResponse.cs",
+              "DocumentMoniker": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.WebApi\\Models\\ApiResponse.cs",
+              "RelativeDocumentMoniker": "TestPlatforma.WebApi\\Models\\ApiResponse.cs",
+              "ToolTip": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.WebApi\\Models\\ApiResponse.cs",
+              "RelativeToolTip": "TestPlatforma.WebApi\\Models\\ApiResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-01T14:02:09.361Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "20260804041728_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.Data\\Migrations\\20260804041728_InitialCreate.cs",
+              "RelativeDocumentMoniker": "TestPlatforma.Data\\Migrations\\20260804041728_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\AliCom\\source\\repos\\Vazifa\\TestPlatforma\\TestPlatforma.Data\\Migrations\\20260804041728_InitialCreate.cs",
+              "RelativeToolTip": "TestPlatforma.Data\\Migrations\\20260804041728_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-04T04:17:29.1Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

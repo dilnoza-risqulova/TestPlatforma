@@ -1,0 +1,17 @@
+C:\Users\AliCom\source\repos\Vazifa\TestPlatforma\TestPlatforma.Data\obj\Debug\net10.0\TestPlatforma.Data.csproj.AssemblyReference.cache
+C:\Users\AliCom\source\repos\Vazifa\TestPlatforma\TestPlatforma.Data\obj\Debug\net10.0\TestPlatforma.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AliCom\source\repos\Vazifa\TestPlatforma\TestPlatforma.Data\obj\Debug\net10.0\TestPlatforma.Data.AssemblyInfoInputs.cache
+C:\Users\AliCom\source\repos\Vazifa\TestPlatforma\TestPlatforma.Data\obj\Debug\net10.0\TestPlatforma.Data.AssemblyInfo.cs
+C:\Users\AliCom\source\repos\Vazifa\TestPlatforma\TestPlatforma.Data\obj\Debug\net10.0\TestPlatforma.Data.csproj.CoreCompileInputs.cache
+C:\Users\AliCom\source\repos\Vazifa\TestPlatforma\TestPlatforma.Data\bin\Debug\net10.0\TestPlatforma.Data.deps.json
+C:\Users\AliCom\source\repos\Vazifa\TestPlatforma\TestPlatforma.Data\bin\Debug\net10.0\TestPlatforma.Data.runtimeconfig.json
+C:\Users\AliCom\source\repos\Vazifa\TestPlatforma\TestPlatforma.Data\bin\Debug\net10.0\TestPlatforma.Data.dll
+C:\Users\AliCom\source\repos\Vazifa\TestPlatforma\TestPlatforma.Data\bin\Debug\net10.0\TestPlatforma.Data.pdb
+C:\Users\AliCom\source\repos\Vazifa\TestPlatforma\TestPlatforma.Data\bin\Debug\net10.0\TestPlatforma.Domain.dll
+C:\Users\AliCom\source\repos\Vazifa\TestPlatforma\TestPlatforma.Data\bin\Debug\net10.0\TestPlatforma.Domain.pdb
+C:\Users\AliCom\source\repos\Vazifa\TestPlatforma\TestPlatforma.Data\obj\Debug\net10.0\TestPlat.89AFE6AD.Up2Date
+C:\Users\AliCom\source\repos\Vazifa\TestPlatforma\TestPlatforma.Data\obj\Debug\net10.0\TestPlatforma.Data.dll
+C:\Users\AliCom\source\repos\Vazifa\TestPlatforma\TestPlatforma.Data\obj\Debug\net10.0\refint\TestPlatforma.Data.dll
+C:\Users\AliCom\source\repos\Vazifa\TestPlatforma\TestPlatforma.Data\obj\Debug\net10.0\TestPlatforma.Data.pdb
+C:\Users\AliCom\source\repos\Vazifa\TestPlatforma\TestPlatforma.Data\obj\Debug\net10.0\TestPlatforma.Data.genruntimeconfig.cache
+C:\Users\AliCom\source\repos\Vazifa\TestPlatforma\TestPlatforma.Data\obj\Debug\net10.0\ref\TestPlatforma.Data.dll
