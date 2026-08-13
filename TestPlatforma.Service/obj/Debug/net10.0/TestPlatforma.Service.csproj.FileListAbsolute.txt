@@ -15,3 +15,4 @@ C:\Users\AliCom\source\repos\Vazifa\TestPlatforma\TestPlatforma.Service\obj\Debu
 C:\Users\AliCom\source\repos\Vazifa\TestPlatforma\TestPlatforma.Service\obj\Debug\net10.0\refint\TestPlatforma.Service.dll
 C:\Users\AliCom\source\repos\Vazifa\TestPlatforma\TestPlatforma.Service\obj\Debug\net10.0\TestPlatforma.Service.pdb
 C:\Users\AliCom\source\repos\Vazifa\TestPlatforma\TestPlatforma.Service\obj\Debug\net10.0\ref\TestPlatforma.Service.dll
+C:\Users\AliCom\source\repos\Vazifa\TestPlatforma\TestPlatforma.Service\obj\Debug\net10.0\TestPlatforma.Service.sourcelink.json

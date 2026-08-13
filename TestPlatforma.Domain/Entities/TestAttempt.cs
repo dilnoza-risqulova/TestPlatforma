@@ -1,5 +1,4 @@
 ﻿using TestPlatforma.Domain.Configuration;
-using TestPlatforma.Domain.Entities;
 
 namespace TestPlatforma.Domain.Entities;
 
@@ -7,6 +6,7 @@ public class TestAttempt : Auditable
 {
     public Guid TestId { get; set; }
     public string StudentName { get; set; } = null!;
+    public Guid? StudentId { get; set; }
     public int CorrectAnswersCount { get; set; }
     public int TotalQuestions { get; set; }
     public int Score { get; set; }
@@ -14,7 +14,11 @@ public class TestAttempt : Auditable
     public decimal Percentage { get; set; }
     public bool IsPassed { get; set; }
     public DateTime SubmittedAt { get; set; }
+    public DateTime StartedAt { get; set; }
+    public int DurationSeconds { get; set; }
+    public bool IsExpired { get; set; }
 
     public Test Test { get; set; } = null!;
+    public User? Student { get; set; }
     public ICollection<StudentAnswer> Answers { get; set; } = new List<StudentAnswer>();
 }

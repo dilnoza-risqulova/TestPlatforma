@@ -1,4 +1,5 @@
-﻿using Microsoft.AspNetCore.Mvc;
+﻿using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Mvc;
 using TestPlatforma.Service.DTOs.Subjects;
 using TestPlatforma.Service.Interfaces;
 using TestPlatforma.WebApi.Models;
@@ -7,6 +8,7 @@ namespace TestPlatforma.WebApi.Controllers;
 
 [ApiController]
 [Route("api/subjects")]
+[Authorize(Roles = "Admin")]
 public class SubjectsController : ControllerBase
 {
     private readonly ISubjectService _service;

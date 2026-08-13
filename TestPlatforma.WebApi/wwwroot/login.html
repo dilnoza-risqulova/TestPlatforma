@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kirish — TestPlatforma</title>
+  <meta name="description" content="TestPlatforma — Onlayn test sinovlari tizimiga kirish" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+<body>
+  <div class="login-page">
+    <div class="login-bg-orbs"></div>
+
+    <!-- Floating grid decoration -->
+    <div style="position:fixed;inset:0;pointer-events:none;z-index:0;
+      background-image:linear-gradient(rgba(99,102,241,0.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(99,102,241,0.04) 1px, transparent 1px);
+      background-size:40px 40px;">
+    </div>
+
+    <div class="login-card">
+      <!-- Logo -->
+      <div class="login-logo-wrap">
+        <div class="login-logo-icon">
+          <i class="fa-solid fa-graduation-cap"></i>
+        </div>
+      </div>
+
+      <h1 class="login-title">TestPlatforma</h1>
+      <p class="login-subtitle">Onlayn test sinovlari va natijalar tizimi</p>
+
+      <!-- Role Selector -->
+      <div style="margin-bottom:20px;">
+        <p style="font-size:12px;font-weight:600;color:var(--text-muted);text-transform:uppercase;letter-spacing:1px;margin-bottom:10px;">
+          Rolni tanlang
+        </p>
+        <div class="role-selector">
+          <div class="role-card active" id="role-student" onclick="selectRole('student')" role="button" tabindex="0">
+            <div class="role-card-icon">🎓</div>
+            <div class="role-card-label">O'quvchi</div>
+            <div style="font-size:10px;color:var(--text-muted);margin-top:3px;">Test yechaman</div>
+          </div>
+          <div class="role-card" id="role-teacher" onclick="selectRole('teacher')" role="button" tabindex="0">
+            <div class="role-card-icon">👨‍🏫</div>
+            <div class="role-card-label">O'qituvchi</div>
+            <div style="font-size:10px;color:var(--text-muted);margin-top:3px;">Boshqaraman</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Login Form -->
+      <form id="login-form" onsubmit="handleLogin(event)" autocomplete="off">
+        <div class="form-group">
+          <label class="form-label" for="login-username">
+            <i class="fa-solid fa-user" style="margin-right:6px;color:var(--indigo-500);font-size:11px;"></i>
+            Foydalanuvchi nomi
+          </label>
+          <div class="input-wrapper">
+            <i class="input-icon fa-solid fa-user"></i>
+            <input
+              type="text"
+              id="login-username"
+              class="input-field"
+              placeholder="Ismingizni kiriting..."
+              autocomplete="username"
+              required
+              minlength="2"
+            />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="login-password">
+            <i class="fa-solid fa-lock" style="margin-right:6px;color:var(--indigo-500);font-size:11px;"></i>
+            Parol
+          </label>
+          <div class="input-wrapper">
+            <i class="input-icon fa-solid fa-lock"></i>
+            <input
+              type="password"
+              id="login-password"
+              class="input-field"
+              placeholder="Parolingizni kiriting..."
+              autocomplete="current-password"
+              required
+              minlength="3"
+            />
+            <button type="button" class="toggle-password" onclick="togglePassword()" id="toggle-pw-btn" title="Parolni ko'rsatish/yashirish">
+              <i class="fa-solid fa-eye" id="toggle-pw-icon"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Error Message -->
+        <div class="login-error" id="login-error">
+          <i class="fa-solid fa-circle-exclamation"></i>
+          <span id="login-error-text">Xato yuz berdi</span>
+        </div>
+
+        <!-- Submit Button -->
+        <button type="submit" class="login-btn" id="login-submit-btn">
+          <span id="login-btn-content">
+            <i class="fa-solid fa-right-to-bracket" style="margin-right:8px;"></i>
+            Tizimga kirish
+          </span>
+        </button>
+      </form>
+
+      <!-- Demo Note -->
+      <div class="login-demo-badge">
+        <i class="fa-solid fa-circle-info" style="color:var(--indigo-500);margin-right:5px;"></i>
+        Demo rejimda <span>istalgan</span> login va parol qabul qilinadi
+      </div>
+
+      <!-- Footer info -->
+      <div style="margin-top:24px;padding-top:18px;border-top:1px solid var(--glass-border);
+        display:flex;align-items:center;justify-content:center;gap:16px;font-size:11px;color:var(--text-muted);">
+        <span><i class="fa-solid fa-shield-halved" style="color:var(--emerald-400);margin-right:4px;"></i>Xavfsiz ulanish</span>
+        <span><i class="fa-solid fa-code" style="color:var(--indigo-500);margin-right:4px;"></i>.NET 10 API</span>
+        <span><i class="fa-solid fa-bolt" style="color:var(--amber-400);margin-right:4px;"></i>Tez ishlash</span>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // ── State ────────────────────────────────────────────────
+    let selectedRole = 'student';
+
+    // ── Redirect if already logged in ───────────────────────
+    (function checkAlreadyLoggedIn() {
+      const session = getSession();
+      if (session) {
+        window.location.replace('./');
+      }
+    })();
+
+    function getSession() {
+      try {
+        const raw = localStorage.getItem('tp_session');
+        return raw ? JSON.parse(raw) : null;
+      } catch { return null; }
+    }
+
+    // ── Role selection ───────────────────────────────────────
+    function selectRole(role) {
+      selectedRole = role;
+      document.getElementById('role-student').classList.toggle('active', role === 'student');
+      document.getElementById('role-teacher').classList.toggle('active', role === 'teacher');
+    }
+
+    // Keyboard support for role cards
+    document.querySelectorAll('.role-card').forEach(card => {
+      card.addEventListener('keydown', e => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          card.click();
+        }
+      });
+    });
+
+    // ── Password toggle ──────────────────────────────────────
+    function togglePassword() {
+      const pwInput = document.getElementById('login-password');
+      const icon = document.getElementById('toggle-pw-icon');
+      if (pwInput.type === 'password') {
+        pwInput.type = 'text';
+        icon.className = 'fa-solid fa-eye-slash';
+      } else {
+        pwInput.type = 'password';
+        icon.className = 'fa-solid fa-eye';
+      }
+    }
+
+    // ── Show error ───────────────────────────────────────────
+    function showError(msg) {
+      const el = document.getElementById('login-error');
+      const txt = document.getElementById('login-error-text');
+      txt.textContent = msg;
+      el.classList.add('show');
+      el.style.animation = 'none';
+      el.offsetHeight; // reflow
+      el.style.animation = 'shakeX 0.4s ease';
+    }
+
+    function hideError() {
+      document.getElementById('login-error').classList.remove('show');
+    }
+
+    // ── Login handler ────────────────────────────────────────
+    async function handleLogin(e) {
+      e.preventDefault();
+      hideError();
+
+      const username = document.getElementById('login-username').value.trim();
+      const password = document.getElementById('login-password').value;
+      const btn = document.getElementById('login-submit-btn');
+      const btnContent = document.getElementById('login-btn-content');
+
+      if (!username || username.length < 2) {
+        showError('Foydalanuvchi nomi kamida 2 ta belgi bo\'lishi kerak');
+        return;
+      }
+      if (!password || password.length < 3) {
+        showError('Parol kamida 3 ta belgi bo\'lishi kerak');
+        return;
+      }
+
+      // Loading state
+      btn.classList.add('loading');
+      btnContent.innerHTML = '<span class="spinner"></span> Tekshirilmoqda...';
+
+      try {
+        // Simulate API delay (demo mode)
+        await new Promise(r => setTimeout(r, 900));
+
+        // Demo auth: any credentials accepted
+        // In production: call real /api/auth/login endpoint here
+        const session = {
+          username: username,
+          role: selectedRole,
+          roleLabel: selectedRole === 'teacher' ? "O'qituvchi" : "O'quvchi",
+          loginTime: new Date().toISOString(),
+          avatar: username.charAt(0).toUpperCase()
+        };
+
+        localStorage.setItem('tp_session', JSON.stringify(session));
+
+        // Success feedback
+        btnContent.innerHTML = '<i class="fa-solid fa-check" style="margin-right:8px;"></i>Muvaffaqiyatli!';
+        btn.style.background = 'linear-gradient(135deg, #059669, #10b981)';
+
+        setTimeout(() => {
+          window.location.replace('./');
+        }, 500);
+
+      } catch (err) {
+        showError('Server bilan ulanishda xatolik yuz berdi. Qayta urinib ko\'ring.');
+        btn.classList.remove('loading');
+        btnContent.innerHTML = '<i class="fa-solid fa-right-to-bracket" style="margin-right:8px;"></i>Tizimga kirish';
+      }
+    }
+
+    // ── Input focus effects ──────────────────────────────────
+    document.getElementById('login-username').focus();
+
+    // Hide error when user types
+    document.querySelectorAll('.input-field').forEach(input => {
+      input.addEventListener('input', hideError);
+    });
+  </script>
+</body>
+</html>

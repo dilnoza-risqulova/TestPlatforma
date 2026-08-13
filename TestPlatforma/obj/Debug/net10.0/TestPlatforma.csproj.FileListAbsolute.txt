@@ -1,0 +1,12 @@
+C:\Users\AliCom\source\repos\Vazifa\TestPlatforma\TestPlatforma\bin\Debug\net10.0\TestPlatforma.deps.json
+C:\Users\AliCom\source\repos\Vazifa\TestPlatforma\TestPlatforma\bin\Debug\net10.0\TestPlatforma.dll
+C:\Users\AliCom\source\repos\Vazifa\TestPlatforma\TestPlatforma\bin\Debug\net10.0\TestPlatforma.pdb
+C:\Users\AliCom\source\repos\Vazifa\TestPlatforma\TestPlatforma\obj\Debug\net10.0\TestPlatforma.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AliCom\source\repos\Vazifa\TestPlatforma\TestPlatforma\obj\Debug\net10.0\TestPlatforma.AssemblyInfoInputs.cache
+C:\Users\AliCom\source\repos\Vazifa\TestPlatforma\TestPlatforma\obj\Debug\net10.0\TestPlatforma.AssemblyInfo.cs
+C:\Users\AliCom\source\repos\Vazifa\TestPlatforma\TestPlatforma\obj\Debug\net10.0\TestPlatforma.csproj.CoreCompileInputs.cache
+C:\Users\AliCom\source\repos\Vazifa\TestPlatforma\TestPlatforma\obj\Debug\net10.0\TestPlatforma.sourcelink.json
+C:\Users\AliCom\source\repos\Vazifa\TestPlatforma\TestPlatforma\obj\Debug\net10.0\TestPlatforma.dll
+C:\Users\AliCom\source\repos\Vazifa\TestPlatforma\TestPlatforma\obj\Debug\net10.0\refint\TestPlatforma.dll
+C:\Users\AliCom\source\repos\Vazifa\TestPlatforma\TestPlatforma\obj\Debug\net10.0\TestPlatforma.pdb
+C:\Users\AliCom\source\repos\Vazifa\TestPlatforma\TestPlatforma\obj\Debug\net10.0\ref\TestPlatforma.dll

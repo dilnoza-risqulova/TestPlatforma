@@ -1,4 +1,5 @@
-﻿using Microsoft.AspNetCore.Mvc;
+﻿using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Mvc;
 using TestPlatforma.Service.DTOs.Attempts;
 using TestPlatforma.Service.Interfaces;
 using TestPlatforma.WebApi.Models;
@@ -7,6 +8,7 @@ namespace TestPlatforma.WebApi.Controllers;
 
 [ApiController]
 [Route("api/student-tests")]
+[Authorize(Roles = "Admin,Student")]
 public class StudentTestsController : ControllerBase
 {
     private readonly IAttemptService _service;

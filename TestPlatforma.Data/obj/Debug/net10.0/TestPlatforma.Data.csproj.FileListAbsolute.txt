@@ -15,3 +15,4 @@ C:\Users\AliCom\source\repos\Vazifa\TestPlatforma\TestPlatforma.Data\obj\Debug\n
 C:\Users\AliCom\source\repos\Vazifa\TestPlatforma\TestPlatforma.Data\obj\Debug\net10.0\TestPlatforma.Data.pdb
 C:\Users\AliCom\source\repos\Vazifa\TestPlatforma\TestPlatforma.Data\obj\Debug\net10.0\TestPlatforma.Data.genruntimeconfig.cache
 C:\Users\AliCom\source\repos\Vazifa\TestPlatforma\TestPlatforma.Data\obj\Debug\net10.0\ref\TestPlatforma.Data.dll
+C:\Users\AliCom\source\repos\Vazifa\TestPlatforma\TestPlatforma.Data\obj\Debug\net10.0\TestPlatforma.Data.sourcelink.json

@@ -7,6 +7,7 @@ public interface IAttemptService
 {
     Task<List<StudentTestDto>> GetPublishedTestsAsync();
     Task<StudentTestDto> GetPublishedTestByIdAsync(Guid id);
+    Task<StartAttemptResultDto> StartAsync(Guid testId, string studentName);
     Task<TestResultDto> SubmitAsync(Guid testId, SubmitTestDto dto);
     Task<AttemptDetailsDto> GetByIdAsync(Guid id);
 }

@@ -1,6 +1,6 @@
 ﻿using Microsoft.EntityFrameworkCore;
 using System.Linq.Expressions;
-using TestPlatform.Data.Context;
+using TestPlatforma.Data.Context;
 using TestPlatforma.Data.IRepositories;
 using TestPlatforma.Domain.Configuration;
 
@@ -52,4 +52,18 @@ public class Repository<TEntity> : IRepository<TEntity> where TEntity : Auditabl
     public void Delete(TEntity entity) => _dbSet.Remove(entity);
 
     public async Task<int> SaveChangesAsync() => await _context.SaveChangesAsync();
+
+    public async Task<(List<TEntity> Items, int TotalCount)> GetPagedAsync(
+    int page, int pageSize,
+    Expression<Func<TEntity, bool>>? filter = null,
+    params string[] includes)
+    {
+        var query = ApplyIncludes(_dbSet.AsQueryable(), includes);
+        if (filter != null) query = query.Where(filter);
+
+        var total = await query.CountAsync();
+        var items = await query.Skip((page - 1) * pageSize).Take(pageSize).ToListAsync();
+
+        return (items, total);
+    }
 }

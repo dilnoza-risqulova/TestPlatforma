@@ -1,0 +1,10 @@
+C:\Users\AliCom\source\repos\Vazifa\TestPlatforma\TestPlatforma.WebApi\wwwroot\js\api.js
+C:\Users\AliCom\source\repos\Vazifa\TestPlatforma\TestPlatforma.WebApi\wwwroot\login.html
+C:\Users\AliCom\source\repos\Vazifa\TestPlatforma\TestPlatforma.WebApi\wwwroot\index.html
+C:\Users\AliCom\source\repos\Vazifa\TestPlatforma\TestPlatforma.WebApi\wwwroot\css\styles.css
+C:\Users\AliCom\source\repos\Vazifa\TestPlatforma\TestPlatforma.WebApi\wwwroot\js\app.js
+wwwroot\css\styles.css
+wwwroot\index.html
+wwwroot\js\api.js
+wwwroot\js\app.js
+wwwroot\login.html

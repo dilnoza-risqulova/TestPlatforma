@@ -1,4 +1,5 @@
-﻿using Microsoft.AspNetCore.Mvc;
+﻿using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Mvc;
 using TestPlatforma.Service.DTOs.Tests;
 using TestPlatforma.Service.Interfaces;
 using TestPlatforma.WebApi.Models;
@@ -7,6 +8,7 @@ namespace TestPlatforma.WebApi.Controllers;
 
 [ApiController]
 [Route("api/tests")]
+[Authorize(Roles = "Admin")]
 public class TestsController : ControllerBase
 {
     private readonly ITestService _service;
@@ -26,10 +28,13 @@ public class TestsController : ControllerBase
     }
 
     [HttpGet]
-    public async Task<ActionResult<ApiResponse<List<TestListDto>>>> GetAll()
+    public async Task<ActionResult<ApiResponse<object>>> GetAll(
+        [FromQuery] int page = 1, [FromQuery] int pageSize = 10,
+        [FromQuery] string? search = null, [FromQuery] Guid? subjectId = null,
+        [FromQuery] bool? isPublished = null)
     {
-        var result = await _service.GetAllAsync();
-        return Ok(new ApiResponse<List<TestListDto>>
+        var result = await _service.GetPagedAsync(page, pageSize, search, subjectId, isPublished);
+        return Ok(new ApiResponse<object>
         {
             StatusCode = 200,
             Message = "Tests retrieved successfully",

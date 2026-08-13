@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TestPlatforma — Onlayn Test Sinovlari Tizimi</title>
+  <meta name="description" content="TestPlatforma orqali onlayn testlar ishlang, natijalarni ko'ring va test platformangizni boshqaring." />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+<body style="display:flex;flex-direction:column;min-height:100vh;">
+
+  <!-- Auth Guard: runs before anything renders -->
+  <script>
+    (function authGuard() {
+      try {
+        const raw = localStorage.getItem('tp_session');
+        if (!raw) { window.location.replace('./login.html'); return; }
+        const s = JSON.parse(raw);
+        if (!s || !s.username || !s.role) { window.location.replace('./login.html'); }
+      } catch {
+        window.location.replace('./login.html');
+      }
+    })();
+  </script>
+
+  <!-- ── Header Navigation ────────────────────────────────── -->
+  <header class="glass-nav" style="position:sticky;top:0;z-index:40;width:100%;padding:0 24px;">
+    <div style="max-width:1280px;margin:0 auto;height:64px;display:flex;align-items:center;justify-content:space-between;gap:16px;">
+
+      <!-- Brand Logo -->
+      <div style="display:flex;align-items:center;gap:12px;cursor:pointer;flex-shrink:0;" id="brand-logo" onclick="handleLogoClick()">
+        <div style="width:40px;height:40px;border-radius:12px;background:linear-gradient(135deg,#4f46e5,#a855f7,#22d3ee);
+          display:flex;align-items:center;justify-content:center;box-shadow:0 4px 16px rgba(99,102,241,0.4);flex-shrink:0;">
+          <i class="fa-solid fa-graduation-cap" style="color:white;font-size:18px;"></i>
+        </div>
+        <div>
+          <div style="font-size:18px;font-weight:800;background:linear-gradient(135deg,#fff,#c7d2fe);
+            -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;line-height:1.2;">
+            TestPlatforma
+          </div>
+          <div style="font-size:11px;color:var(--text-muted);font-weight:500;" id="header-role-label">
+            Loading...
+          </div>
+        </div>
+      </div>
+
+      <!-- Center: Mode Switcher (only show if teacher) -->
+      <div id="mode-switcher" style="display:none;background:rgba(10,15,30,0.8);padding:4px;border-radius:12px;
+        border:1px solid var(--glass-border);gap:4px;align-items:center;">
+        <button id="nav-student-btn" onclick="switchMode('student')"
+          style="padding:7px 16px;border-radius:9px;font-size:13px;font-weight:600;border:none;cursor:pointer;
+          display:flex;align-items:center;gap:7px;transition:all 0.2s;color:var(--text-secondary);background:transparent;">
+          <i class="fa-solid fa-user-graduate" style="font-size:11px;"></i>O'quvchi
+        </button>
+        <button id="nav-teacher-btn" onclick="switchMode('teacher')"
+          style="padding:7px 16px;border-radius:9px;font-size:13px;font-weight:600;border:none;cursor:pointer;
+          display:flex;align-items:center;gap:7px;transition:all 0.2s;color:var(--text-secondary);background:transparent;">
+          <i class="fa-solid fa-chalkboard-user" style="font-size:11px;"></i>O'qituvchi
+        </button>
+      </div>
+
+      <!-- Right: Connection badge + User -->
+      <div style="display:flex;align-items:center;gap:12px;flex-shrink:0;">
+        <!-- Connection badge -->
+        <div id="connection-badge" style="padding:5px 12px;border-radius:999px;font-size:11px;font-weight:600;
+          display:flex;align-items:center;gap:6px;background:rgba(16,185,129,0.1);color:#34d399;
+          border:1px solid rgba(52,211,153,0.25);white-space:nowrap;">
+          <span style="width:7px;height:7px;border-radius:50%;background:#34d399;" id="conn-dot"></span>
+          <span id="connection-text">API</span>
+        </div>
+
+        <!-- User avatar + dropdown -->
+        <div style="position:relative;" id="user-menu-wrap">
+          <button class="user-avatar" id="user-avatar-btn" onclick="toggleUserDropdown()"
+            title="Profil menyusi" style="display:flex;align-items:center;justify-content:center;">
+            <span id="user-avatar-letter">?</span>
+          </button>
+
+          <!-- Dropdown -->
+          <div class="user-dropdown hidden" id="user-dropdown">
+            <div class="user-dropdown-header">
+              <div class="user-dropdown-name" id="dd-username">—</div>
+              <div class="user-dropdown-role" id="dd-role">—</div>
+            </div>
+            <button class="user-dropdown-item" id="dd-switch-mode-btn" onclick="handleDropdownSwitchMode()" style="display:none;">
+              <i class="fa-solid fa-repeat" style="width:16px;color:var(--indigo-500);"></i>
+              <span id="dd-switch-label">Rejimni almashtirish</span>
+            </button>
+            <button class="user-dropdown-item danger" onclick="handleLogout()">
+              <i class="fa-solid fa-right-from-bracket" style="width:16px;color:var(--rose-400);"></i>
+              Chiqish
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ── Main App Container ────────────────────────────────── -->
+  <main id="app-container" style="flex:1;max-width:1280px;width:100%;margin:0 auto;padding:24px 24px 40px;animation:fadeIn 0.4s ease-out;">
+    <!-- Dynamic content rendered by app.js -->
+    <div style="display:flex;align-items:center;justify-content:center;min-height:60vh;">
+      <div style="text-align:center;">
+        <div class="spinner" style="width:36px;height:36px;border-width:3px;margin:0 auto 16px;"></div>
+        <p style="color:var(--text-muted);font-size:14px;">Yuklanmoqda...</p>
+      </div>
+    </div>
+  </main>
+
+  <!-- ── Footer ────────────────────────────────────────────── -->
+  <footer style="border-top:1px solid var(--glass-border);background:rgba(3,7,18,0.85);padding:16px 24px;">
+    <div style="max-width:1280px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;
+      justify-content:space-between;gap:12px;font-size:12px;color:var(--text-muted);">
+      <p>© 2026 TestPlatforma. Barcha huquqlar himoyalangan.</p>
+      <div style="display:flex;align-items:center;gap:20px;">
+        <span><i class="fa-solid fa-code" style="color:var(--indigo-500);margin-right:5px;"></i>.NET 10 Web API</span>
+        <span><i class="fa-solid fa-database" style="color:var(--cyan-400);margin-right:5px;"></i>PostgreSQL</span>
+        <span><i class="fa-solid fa-bolt" style="color:var(--amber-400);margin-right:5px;"></i>Vanilla JS</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ── Modal Container ───────────────────────────────────── -->
+  <div id="modal-container" style="display:none;position:fixed;inset:0;z-index:50;align-items:center;justify-content:center;padding:16px;"
+    class="modal-overlay">
+    <div id="modal-content" class="glass-card" style="max-width:520px;width:100%;border-radius:20px;
+      padding:32px;position:relative;border:1px solid var(--glass-border);box-shadow:0 24px 80px rgba(0,0,0,0.5);
+      animation:fadeInUp 0.3s ease-out;">
+    </div>
+  </div>
+
+  <!-- ── Toast Container ───────────────────────────────────── -->
+  <div id="toast-container" style="position:fixed;bottom:24px;right:24px;z-index:60;
+    display:flex;flex-direction:column;gap:10px;max-width:340px;width:100%;pointer-events:none;">
+  </div>
+
+  <!-- ── Scripts ───────────────────────────────────────────── -->
+  <script src="js/api.js"></script>
+  <script src="js/app.js"></script>
+
+  <script>
+    // ── Session & Header Setup ────────────────────────────────
+    let currentSession = null;
+    let currentViewMode = null; // 'student' or 'teacher' (for teachers only)
+
+    function loadSession() {
+      try {
+        const raw = localStorage.getItem('tp_session');
+        currentSession = raw ? JSON.parse(raw) : null;
+      } catch { currentSession = null; }
+      return currentSession;
+    }
+
+    function initHeader() {
+      const session = loadSession();
+      if (!session) return;
+
+      // Avatar letter
+      document.getElementById('user-avatar-letter').textContent = session.avatar || session.username.charAt(0).toUpperCase();
+
+      // Header role label
+      const roleLabel = session.role === 'teacher' ? "👨‍🏫 O'qituvchi paneli" : "🎓 O'quvchi paneli";
+      document.getElementById('header-role-label').textContent = roleLabel;
+
+      // Dropdown
+      document.getElementById('dd-username').textContent = session.username;
+      document.getElementById('dd-role').textContent = session.roleLabel || (session.role === 'teacher' ? "O'qituvchi" : "O'quvchi");
+
+      // Mode switcher for teachers
+      if (session.role === 'teacher') {
+        document.getElementById('mode-switcher').style.display = 'flex';
+        document.getElementById('dd-switch-mode-btn').style.display = 'flex';
+        currentViewMode = 'teacher';
+        updateModeSwitcher('teacher');
+      } else {
+        currentViewMode = 'student';
+      }
+
+      // Connection badge animation
+      animateConnectionBadge();
+    }
+
+    function animateConnectionBadge() {
+      const dot = document.getElementById('conn-dot');
+      if (dot) {
+        dot.style.animation = 'pulseGlow 2s infinite';
+        // Make it blink
+        setInterval(() => {
+          dot.style.opacity = dot.style.opacity === '0.4' ? '1' : '0.4';
+        }, 1500);
+      }
+    }
+
+    // ── Mode Switch (Teacher) ─────────────────────────────────
+    function switchMode(mode) {
+      currentViewMode = mode;
+      updateModeSwitcher(mode);
+
+      // Update header label
+      const roleLabel = mode === 'teacher' ? "👨‍🏫 O'qituvchi paneli" : "🎓 O'quvchi paneli";
+      document.getElementById('header-role-label').textContent = roleLabel;
+
+      // Notify app.js to re-render
+      if (typeof window.onModeSwitch === 'function') {
+        window.onModeSwitch(mode);
+      }
+    }
+
+    function updateModeSwitcher(mode) {
+      const studentBtn = document.getElementById('nav-student-btn');
+      const teacherBtn = document.getElementById('nav-teacher-btn');
+
+      const activeStyle = 'background:var(--indigo-600);color:white;box-shadow:0 4px 12px rgba(99,102,241,0.35);';
+      const inactiveStyle = 'background:transparent;color:var(--text-secondary);box-shadow:none;';
+
+      if (mode === 'student') {
+        studentBtn.style.cssText += activeStyle;
+        teacherBtn.style.cssText += inactiveStyle;
+        if (currentSession) {
+          document.getElementById('dd-switch-label').textContent = "O'qituvchi rejimine o'tish";
+        }
+      } else {
+        teacherBtn.style.cssText += activeStyle;
+        studentBtn.style.cssText += inactiveStyle;
+        if (currentSession) {
+          document.getElementById('dd-switch-label').textContent = "O'quvchi rejimine o'tish";
+        }
+      }
+    }
+
+    function handleDropdownSwitchMode() {
+      closeUserDropdown();
+      const newMode = currentViewMode === 'teacher' ? 'student' : 'teacher';
+      switchMode(newMode);
+    }
+
+    // ── User Dropdown ─────────────────────────────────────────
+    function toggleUserDropdown() {
+      const dd = document.getElementById('user-dropdown');
+      dd.classList.toggle('hidden');
+    }
+
+    function closeUserDropdown() {
+      document.getElementById('user-dropdown').classList.add('hidden');
+    }
+
+    // Close dropdown when clicking outside
+    document.addEventListener('click', (e) => {
+      const wrap = document.getElementById('user-menu-wrap');
+      if (wrap && !wrap.contains(e.target)) {
+        closeUserDropdown();
+      }
+    });
+
+    // ── Logout ────────────────────────────────────────────────
+    function handleLogout() {
+      localStorage.removeItem('tp_session');
+      window.location.replace('./login.html');
+    }
+
+    // ── Logo Click ────────────────────────────────────────────
+    function handleLogoClick() {
+      closeUserDropdown();
+      if (typeof window.renderHome === 'function') {
+        window.renderHome();
+      }
+    }
+
+    // ── Init ──────────────────────────────────────────────────
+    initHeader();
+
+    // Expose session getter for app.js
+    window.getAppSession = () => currentSession;
+    window.getViewMode = () => currentViewMode;
+  </script>
+</body>
+</html>

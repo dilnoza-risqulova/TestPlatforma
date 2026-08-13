@@ -1,10 +1,9 @@
 ﻿using Microsoft.EntityFrameworkCore;
 using TestPlatforma.Domain.Configuration;
 using TestPlatforma.Domain.Entities;
-using TestPlatforma.Domain.Configuration;
-using TestPlatforma.Domain.Entities;
+using TestPlatforma.Domain.Enums;
 
-namespace TestPlatform.Data.Context;
+namespace TestPlatforma.Data.Context;
 
 public class AppDbContext : DbContext
 {
@@ -16,6 +15,9 @@ public class AppDbContext : DbContext
     public DbSet<AnswerOption> AnswerOptions => Set<AnswerOption>();
     public DbSet<TestAttempt> TestAttempts => Set<TestAttempt>();
     public DbSet<StudentAnswer> StudentAnswers => Set<StudentAnswer>();
+    public DbSet<User> Users => Set<User>();
+    public DbSet<Topic> Topics => Set<Topic>();
+    public DbSet<Certificate> Certificates => Set<Certificate>();
 
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
@@ -46,7 +48,7 @@ public class AppDbContext : DbContext
             e.HasMany(x => x.Attempts)
                 .WithOne(x => x.Test)
                 .HasForeignKey(x => x.TestId)
-                .OnDelete(DeleteBehavior.Restrict); // urinish bo'lsa test o'chmasin
+                .OnDelete(DeleteBehavior.Restrict);
         });
 
         // Question
@@ -76,12 +78,44 @@ public class AppDbContext : DbContext
                 .WithOne(x => x.TestAttempt)
                 .HasForeignKey(x => x.TestAttemptId)
                 .OnDelete(DeleteBehavior.Cascade);
+
+            e.HasOne(x => x.Student)
+                .WithMany()
+                .HasForeignKey(x => x.StudentId)
+                .OnDelete(DeleteBehavior.SetNull);
         });
 
         // StudentAnswer
         modelBuilder.Entity<StudentAnswer>(e =>
         {
             e.HasIndex(x => new { x.TestAttemptId, x.QuestionId }).IsUnique();
+        });
+
+        // User
+        modelBuilder.Entity<User>(e =>
+        {
+            e.Property(x => x.FullName).IsRequired().HasMaxLength(150);
+            e.Property(x => x.Email).IsRequired().HasMaxLength(200);
+            e.HasIndex(x => x.Email).IsUnique();
+            e.Property(x => x.PasswordHash).IsRequired();
+        });
+
+        // Topic
+        modelBuilder.Entity<Topic>(e =>
+        {
+            e.Property(x => x.Name).IsRequired().HasMaxLength(100);
+            e.HasIndex(x => x.Name).IsUnique();
+
+            e.HasMany(x => x.Tests)
+                .WithMany(x => x.Topics)
+                .UsingEntity(j => j.ToTable("TestTopics"));
+        });
+
+        // Certificate
+        modelBuilder.Entity<Certificate>(e =>
+        {
+            e.Property(x => x.CertificateNumber).IsRequired().HasMaxLength(50);
+            e.HasIndex(x => x.CertificateNumber).IsUnique();
         });
 
         base.OnModelCreating(modelBuilder);
